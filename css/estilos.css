@@ -1,0 +1,60 @@
+header {
+  background-color: rgb(1, 22, 78);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+#custom-navbar {
+  background: linear-gradient(to right, #61ba6d, #20143c);
+}
+
+h1 {
+  color: #4e0beb; /* Títulos morados */
+  font-weight: 700;
+}
+
+.nosotros {
+  color: #555;
+  text-align: justify;
+  line-height: 2em;
+}
+.nosotros p {
+  color: #4e0beb;
+}
+
+.servicios h1 {
+  color: #4e0beb;
+}
+
+.servicios .card {
+  border: none;
+  transition: transform 0.3s ease;
+}
+.servicios .card:hover {
+  transform: scale(1.05);
+}
+
+.contactenos {
+  background: linear-gradient(to right, #61ba6d, #cbc8d1);
+}
+
+footer {
+  background: linear-gradient(to right, #61ba6d, #1d1d1d);
+  color: #ccc;
+}
+
+.carrusel {
+  padding-top: 10px;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  border-radius: 20px;
+}
+
+.btn-info {
+  border-radius: 20px;
+}

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sando Systems</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/estilos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top" id="custom-navbar">
+        <div class="container-fluid">
+          <a class="navbar-brand text-light ms-3" href="#">
+            <img
+              src="./img/losando.png"
+              alt="Logo"
+              height="60"
+              class="d-inline-block align-text-top"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav me-3">
+              <li class="nav-item">
+                <a class="nav-link text-light" aria-current="page" href="#"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-light" href="#nosotros">Nosotros</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle text-light"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                  data-bs-auto-close="outside"
+                >
+                  Servicios
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li>
+                    <a class="dropdown-item" href="#servicios"
+                      >Soporte Técnico de Pcs</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#servicios"
+                      >Soporte Técnico de Pcs Online</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#servicios"
+                      >Instalación de Camara de seguridad</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#servicios"
+                      >Instalación y Configuracion</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-light" href="#contactenos"
+                  >Contactenos</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="carrusel mt-5">
+      <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleIndicators"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="./img/barner.png" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="./img/barner2.png" class="d-block w-100" alt="..." />
+          </div>
+          <div class="carousel-item">
+            <img src="./img/barner3.png" class="d-block w-100" alt="..." />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="nosotros container my-5 py-5" id="nosotros">
+      <h1 class="text-center mb-4">Quiénes Somos</h1>
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea aliquam
+            repudiandae labore debitis rem deserunt ea itaque accusamus? Ut
+            blanditiis, odit perspiciatis tenetur sed tempora maxime non illum
+            aliquid accusantium! Lorem ipsum dolor sit amet consectetur
+            adipisicing elit. Ea aliquam repudiandae labore debitis rem deserunt
+            ea itaque accusamus? Ut blanditiis, odit perspiciatis tenetur sed
+            tempora maxime non illum aliquid accusantium!
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea aliquam
+            repudiandae labore debitis rem deserunt ea itaque accusamus? Ut
+            blanditiis, odit perspiciatis tenetur sed tempora maxime non illum
+            aliquid accusantium!
+          </p>
+        </div>
+        <div class="col-md-5">
+          <img
+            src="./img/imgq.jpg"
+            class="img-fluid rounded shadow-lg"
+            alt="Reparación de placa base"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="servicios container my-5 py-5" id="servicios">
+      <h1 class="text-center mb-5">Servicios</h1>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100 shadow">
+            <img
+              src="./img/img01.jpg"
+              class="card-img-top"
+              alt="Soporte Técnico de PCs"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">Soporte Técnico de Pcs</h5>
+              <p class="card-text">
+                Ahora que ya sabes mucho más sobre el Soporte técnico de
+                computadoras en la Escuela de Negocios especializada en
+                hostelería.
+              </p>
+              <a href="#" class="btn btn-primary">Ver Más</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow">
+            <img
+              src="./img/img02.jpg"
+              class="card-img-top"
+              alt="Soporte Técnico de Pcs Online"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">Soporte Técnico de Pcs Online</h5>
+              <p class="card-text">
+                Ahora que ya sabes mucho más sobre el Soporte técnico de
+                computadoras en la Escuela de Negocios especializada en
+                hostelería.
+              </p>
+              <a href="#" class="btn btn-primary">Ver Más</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 shadow">
+            <img
+              src="./img/img03.jpg"
+              class="card-img-top"
+              alt="Instalación de Cámaras"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">Servicio 3</h5>
+              <p class="card-text">
+                La seguridad electrónica actualmente tiene muchos programas de
+                enseñanza protección, la instalación de cámaras de seguridad es
+                sin duda, no solo una necesidad primordial.
+              </p>
+              <a href="#" class="btn btn-primary">Ver Más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contactenos py-5" id="contactenos">
+      <div class="container">
+        <h1 class="text-center mb-4">Contactenos</h1>
+        <div class="row justify-content-center">
+          <div class="container py-5">
+            <form class="text-dark">
+              <div class="row mb-3">
+                <div class="col-md-4 mb-3">
+                  <label for="nombre" class="form-label">Nombres:</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nombre"
+                    placeholder="Registre Sus Nombres Completos"
+                  />
+                </div>
+                <div class="col-md-4 mb-3">
+                  <label for="correo" class="form-label"
+                    >Correo Electrónico:</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="correo"
+                    placeholder="Escriba su correo aquí"
+                  />
+                </div>
+                <div class="col-md-4 mb-3">
+                  <label for="asunto" class="form-label">Asunto:</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="asunto"
+                    placeholder="Registre el Asunto"
+                  />
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje:</label>
+                <textarea
+                  class="form-control"
+                  id="mensaje"
+                  rows="4"
+                  placeholder="Escriba su mensaje a enviar"
+                ></textarea>
+              </div>
+              <div class="text-center">
+                <button type="submit" class="btn btn-primary px-5">
+                  Enviar
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <br />
+
+    <footer class="text-center bydarkn py-5">
+      <div class="social-icons mb-2">
+        <a href="https://www.youtube.com" class="text-light mx-2"
+          ><i class="bi bi-youtube fs-4"></i
+        ></a>
+        <a href="https://www.instagram.com" class="text-light mx-2"
+          ><i class="bi bi-instagram fs-4"></i
+        ></a>
+        <a href="#" class="text-light mx-2"
+          ><i class="bi bi-whatsapp fs-4"></i
+        ></a>
+      </div>
+      <small
+        >© 2025 Copyright.
+        <a href="#" style="color: white">Mis derechos reservados.com</a></small
+      >
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/popper.min.js"></script>
+  </body>
+</html>
